@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: "daily"
     versioning-strategy: "increase"
+    ignore:
+      - dependency-name: "handsontable"
+        update-types:
+          - "version-update:semver-major"
     groups:
       svelte:
         patterns:

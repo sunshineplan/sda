@@ -17,7 +17,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "diff": "^9.0.0",
     "handsontable": "^18.1.4",
-    "svelte": "^5.61.1",
+    "svelte": "^5.62.0",
     "svelte-check": "^4.8.1",
     "ts-node": "^10.9.2",
     "tslib": "^2.9.1",
